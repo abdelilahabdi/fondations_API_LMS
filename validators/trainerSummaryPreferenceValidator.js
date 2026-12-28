@@ -15,3 +15,5 @@ const updateTrainerSummaryPreferenceSchema = z.object({
 module.exports = {
     updateTrainerSummaryPreferenceSchema,
 };
+
+//
